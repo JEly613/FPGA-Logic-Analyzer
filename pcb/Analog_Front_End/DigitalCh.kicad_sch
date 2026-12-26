@@ -161,185 +161,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Trim_Small"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 1.524 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "C_Trim_Small"
-				(at 3.048 -3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Trimmable capacitor, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "trimmer variable capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Trim_Small_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 1.524) (xy -0.762 -1.524)
-					)
-					(stroke
-						(width 0.1778)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 0.381 1.778)
-					)
-					(stroke
-						(width 0.1778)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_Trim_Small_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:D_Schottky_Dual_Series_ACK_Parallel"
+		(symbol "Device:D_Schottky_Dual_Series_AKC_Parallel"
 			(pin_names
 				(offset 0.762)
 				(hide yes)
@@ -359,7 +181,7 @@
 					)
 				)
 			)
-			(property "Value" "D_Schottky_Dual_Series_ACK_Parallel"
+			(property "Value" "D_Schottky_Dual_Series_AKC_Parallel"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -391,7 +213,7 @@
 					)
 				)
 			)
-			(property "Description" "Dual Schottky diode, anode/center/cathode"
+			(property "Description" "Dual Schottky diode, anode/cathode/center"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -413,7 +235,7 @@
 					)
 				)
 			)
-			(symbol "D_Schottky_Dual_Series_ACK_Parallel_0_1"
+			(symbol "D_Schottky_Dual_Series_AKC_Parallel_0_1"
 				(circle
 					(center -1.27 0)
 					(radius 0.254)
@@ -516,9 +338,9 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at 5.08 2.54 180)
 					(length 2.54)
-					(name "A"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -534,9 +356,9 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 2.54 180)
+					(at -5.08 0 0)
 					(length 2.54)
-					(name "K"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1106,7 +928,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "TLV1702AIDGKR:SOP65P490X110-8N"
+			(property "Footprint" "AFE_Footprints:SOP65P490X110-8N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1202,7 +1024,7 @@
 						(type background)
 					)
 				)
-				(pin output line
+				(pin open_collector line
 					(at 17.78 5.08 180)
 					(length 5.08)
 					(name "1OUT"
@@ -1310,7 +1132,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin open_collector line
 					(at 17.78 2.54 180)
 					(length 5.08)
 					(name "2OUT"
@@ -1741,7 +1563,7 @@
 		)
 		(uuid "93e0a2a0-34d7-4018-97af-f68f31d8747f")
 	)
-	(text "2pF"
+	(text "2 x 2pF"
 		(exclude_from_sim no)
 		(at 139.446 67.818 0)
 		(effects
@@ -1763,7 +1585,7 @@
 		)
 		(uuid "c2617493-1353-47f4-aefe-36e6cf8a8c60")
 	)
-	(text "compensation:\n2pF series clamp\n+ 1pF comparator\n+ 2-4pF ish of parasitic cap maybe\n+ 2-10pF trimmer cap\n= 10pF"
+	(text "compensation:\n4pF series clamp (2 x 2pF)\n+ 1pF comparator\n+ 2-4pF ish of parasitic cap maybe\n+ 2.2pF fixed cap (C0G)\n= 10pF"
 		(exclude_from_sim no)
 		(at 104.648 48.768 0)
 		(effects
@@ -1774,7 +1596,7 @@
 		)
 		(uuid "dc4e3310-8c0a-4e5d-9063-48f34183a76a")
 	)
-	(text "2-10pF"
+	(text "C0G"
 		(exclude_from_sim no)
 		(at 117.094 68.58 0)
 		(effects
@@ -3382,7 +3204,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Dual_Series_ACK_Parallel")
+		(lib_id "Device:D_Schottky_Dual_Series_AKC_Parallel")
 		(at 128.27 63.5 270)
 		(unit 1)
 		(body_style 1)
@@ -3404,7 +3226,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAS70W-AU_R1_000A1"
+		(property "Value" "BAS70SW-AU_R1_000A1"
 			(at 133.35 65.0874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3784,7 +3606,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TLV1702AIDGKR:SOP65P490X110-8N"
+		(property "Footprint" "AFE_Footprints:SOP65P490X110-8N"
 			(at 124.46 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4750,7 +4572,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Trim_Small")
+		(lib_id "Device:C_Small")
 		(at 111.76 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -4772,7 +4594,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "JZ100"
+		(property "Value" "2.2pF"
 			(at 114.3 65.9129 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4805,7 +4627,7 @@
 				)
 			)
 		)
-		(property "Description" "Trimmable capacitor, small symbol"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 111.76 64.77 0)
 			(hide yes)
 			(show_name no)

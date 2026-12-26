@@ -7,7 +7,7 @@
     (property "Value" "TLV1702AIDGKR" (id 1) (at -12.7 -16.7 0.0)
       (effects (font (size 1.27 1.27)) (justify bottom left))
     )
-    (property "Footprint" "TLV1702AIDGKR:SOP65P490X110-8N" (id 2) (at 0 0 0)
+    (property "Footprint" "AFE_Footprints:SOP65P490X110-8N" (id 2) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
     (property "Datasheet" "http://www.ti.com/lit/gpn/tlv1702" (id 3) (at 0 0 0)
@@ -80,7 +80,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin output line (at 17.78 5.08 180.0) (length 5.08)
+      (pin open_collector line (at 17.78 5.08 180.0) (length 5.08)
         (name "1OUT"
           (effects (font (size 1.016 1.016)))
         )
@@ -88,7 +88,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin output line (at 17.78 2.54 180.0) (length 5.08)
+      (pin open_collector line (at 17.78 2.54 180.0) (length 5.08)
         (name "2OUT"
           (effects (font (size 1.016 1.016)))
         )
