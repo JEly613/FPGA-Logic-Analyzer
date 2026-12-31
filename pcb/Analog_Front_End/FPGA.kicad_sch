@@ -1424,7 +1424,7 @@
 	)
 	(global_label "3V3_EN"
 		(shape output)
-		(at 152.4 69.85 0)
+		(at 152.4 72.39 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1434,7 +1434,7 @@
 		)
 		(uuid "8c0cdb41-4699-41ab-86d9-85c7138ca0a0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.3399 69.85 0)
+			(at 162.3399 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1568,7 +1568,7 @@
 	)
 	(global_label "2V5_EN"
 		(shape output)
-		(at 152.4 72.39 0)
+		(at 152.4 69.85 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1578,7 +1578,7 @@
 		)
 		(uuid "da007fad-ee34-4b7c-a081-11c7e72c5bba")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.3399 72.39 0)
+			(at 162.3399 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
